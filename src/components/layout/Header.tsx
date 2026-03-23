@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { Menu, Search, ExternalLink } from 'lucide-react';
-import { ThemeToggle } from '../ThemeToggle';
 import { SearchModal } from '../search/SearchModal';
 
 interface HeaderProps {
@@ -25,7 +24,14 @@ export function Header({ onMenuClick }: HeaderProps) {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 h-16 z-[300] border-b border-border-primary" style={{ background: 'var(--glass-bg)', backdropFilter: 'blur(16px) saturate(180%)', WebkitBackdropFilter: 'blur(16px) saturate(180%)' }}>
+      <header
+        className="fixed top-0 left-0 right-0 h-16 z-[300] border-b border-border-primary"
+        style={{
+          background: 'var(--glass-bg)',
+          backdropFilter: 'blur(20px) saturate(180%)',
+          WebkitBackdropFilter: 'blur(20px) saturate(180%)',
+        }}
+      >
         <div className="h-full px-5 flex items-center justify-between max-w-full">
           {/* Left: Mobile Menu + Logo */}
           <div className="flex items-center gap-3">
@@ -37,10 +43,12 @@ export function Header({ onMenuClick }: HeaderProps) {
               <Menu className="w-[18px] h-[18px] text-text-secondary" />
             </button>
             <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-brand-primary to-brand-secondary flex items-center justify-center">
-                <span className="text-white text-xs font-bold">C</span>
+              <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-cyan-500 to-cyan-400 flex items-center justify-center shadow-cyan">
+                <span className="text-white text-xs font-bold">Y</span>
               </div>
-              <span className="text-[15px] font-semibold text-text-primary tracking-tight">ComponentHub</span>
+              <span className="text-[15px] font-semibold text-text-primary tracking-tight">
+                Component<span className="text-brand-primary">Hub</span>
+              </span>
             </div>
           </div>
 
@@ -75,9 +83,8 @@ export function Header({ onMenuClick }: HeaderProps) {
               aria-label="Portfolio Home"
               title="Visit Portfolio"
             >
-              <ExternalLink className="w-[18px] h-[18px] text-text-tertiary group-hover:text-text-primary transition-colors" />
+              <ExternalLink className="w-[18px] h-[18px] text-text-tertiary group-hover:text-brand-primary transition-colors" />
             </a>
-            <ThemeToggle />
           </div>
         </div>
       </header>

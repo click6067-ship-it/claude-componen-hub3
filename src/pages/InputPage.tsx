@@ -39,7 +39,7 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Input</h1>
       <p className="text-text-secondary mb-12">
-        Form element for collecting text input. Supports labels, validation, and helper text.
+        Form element with Electric Cyan focus glow. Supports labels, validation, and helper text.
       </p>
 
       <ComponentPreview title="Basic Input" description="A simple text input." code={basicCode}>

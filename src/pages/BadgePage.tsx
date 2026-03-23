@@ -5,7 +5,7 @@ import { PropsTable } from '@/components/docs/PropsTable';
 
 export function BadgePage() {
   const badgeProps = [
-    { name: 'variant', type: "'default' | 'success' | 'warning' | 'error' | 'info'", default: "'default'", description: 'The visual style of the badge.' },
+    { name: 'variant', type: "'default' | 'success' | 'warning' | 'error' | 'info' | 'lime' | 'trigger' | 'muted'", default: "'default'", description: 'The visual style of the badge. Includes v1.1 logic states.' },
     { name: 'children', type: 'ReactNode', description: 'Content displayed inside the badge.' },
   ];
 
@@ -54,6 +54,17 @@ function MyComponent() {
         </div>
       </ComponentPreview>
 
+      <ComponentPreview title="Logic States (v1.1)" description="Functional logic badges for AI/Technical UIs.">
+        <div className="flex flex-wrap gap-2">
+          <Badge variant="lime">Compiled</Badge>
+          <Badge variant="trigger">Carry Out</Badge>
+          <Badge variant="muted">PAD</Badge>
+          <Badge variant="lime">Output: OK</Badge>
+          <Badge variant="trigger">Threshold Met</Badge>
+          <Badge variant="muted">Inactive</Badge>
+        </div>
+      </ComponentPreview>
+
       <ComponentPreview title="With Content" description="Badges with various content.">
         <div className="flex flex-wrap gap-2">
           <Badge variant="success">Verified</Badge>
@@ -65,7 +76,7 @@ function MyComponent() {
       </ComponentPreview>
 
       <ComponentPreview title="In Context" description="Real-world usage example.">
-        <div className="max-w-sm p-5 rounded-xl border border-border-primary">
+        <div className="max-w-sm p-5 rounded-xl border border-border-primary glass-card">
           <div className="flex items-center justify-between mb-3">
             <h3 className="text-[15px] font-semibold text-text-primary">Premium Plan</h3>
             <Badge variant="success">Active</Badge>

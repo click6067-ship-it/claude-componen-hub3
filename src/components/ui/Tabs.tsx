@@ -45,7 +45,7 @@ export function TabsList({ children, className }: TabsListProps) {
   return (
     <div
       className={clsx(
-        'inline-flex items-center gap-0.5 p-1 bg-bg-tertiary rounded-xl',
+        'inline-flex items-center gap-0.5 p-1 bg-bg-tertiary rounded-xl border border-border-primary',
         className
       )}
     >
@@ -67,7 +67,7 @@ export function TabsTrigger({ value, children, className }: TabsTriggerProps) {
       className={clsx(
         'px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200',
         isActive
-          ? 'bg-bg-primary text-text-primary shadow-sm'
+          ? 'bg-bg-secondary text-brand-primary shadow-sm'
           : 'text-text-tertiary hover:text-text-secondary',
         className
       )}

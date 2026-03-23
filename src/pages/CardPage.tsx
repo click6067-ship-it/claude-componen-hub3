@@ -5,7 +5,8 @@ import { PropsTable } from '@/components/docs/PropsTable';
 export function CardPage() {
   const cardProps = [
     { name: 'children', type: 'ReactNode', description: 'Content displayed inside the card.' },
-    { name: 'hover', type: 'boolean', default: 'true', description: 'Enable/disable hover effect.' },
+    { name: 'hover', type: 'boolean', default: 'true', description: 'Enable/disable hover effect with glass sweep and cyan glow.' },
+    { name: 'state', type: "'default' | 'active' | 'trigger' | 'success' | 'neutral' | 'muted'", default: "'default'", description: 'Contextual border state for logic-based UI (v1.1).' },
   ];
 
   const basicCode = `import { Card } from '@/components/ui/Card';
@@ -24,8 +25,7 @@ function MyComponent() {
     Card Title
   </h3>
   <p className="text-text-secondary">
-    This is a card component with hover effects.
-    It can contain any content you want.
+    Obsidian Glass card with hover glow and sweep animation.
   </p>
 </Card>`;
 
@@ -33,13 +33,13 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Card</h1>
       <p className="text-text-secondary mb-12">
-        Container component for grouping related content. Supports hover effects and shadows.
+        Obsidian Glass container with Yongha glassmorphism — backdrop blur, cyan glow on hover, and diagonal sweep animation.
       </p>
 
-      <ComponentPreview title="Basic Card" description="A simple card." code={basicCode}>
+      <ComponentPreview title="Basic Card" description="A simple glass card." code={basicCode}>
         <Card className="w-full max-w-sm">
           <h3 className="text-xl font-semibold text-text-primary mb-2">Card Title</h3>
-          <p className="text-text-secondary">This is a basic card component.</p>
+          <p className="text-text-secondary">This is a basic glass card component.</p>
         </Card>
       </ComponentPreview>
 
@@ -47,15 +47,15 @@ function MyComponent() {
         <Card className="w-full max-w-sm">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-xl bg-brand-primary/10 flex items-center justify-center">
-              <span className="text-brand-primary text-sm font-bold">DS</span>
+              <span className="text-brand-primary text-sm font-bold">YH</span>
             </div>
             <div>
-              <h3 className="text-[15px] font-semibold text-text-primary">Design System</h3>
+              <h3 className="text-[15px] font-semibold text-text-primary">Yongha Design</h3>
               <p className="text-[12px] text-text-tertiary">Updated 2 hours ago</p>
             </div>
           </div>
           <p className="text-sm text-text-secondary mb-4">
-            A comprehensive design system with reusable components and guidelines.
+            A comprehensive design system with Obsidian Glass components and Electric Cyan accents.
           </p>
           <div className="flex gap-2">
             <span className="px-2 py-0.5 text-[11px] rounded-md bg-brand-primary/10 text-brand-primary font-medium">Design</span>
@@ -69,9 +69,34 @@ function MyComponent() {
           {[1, 2, 3].map((i) => (
             <Card key={i}>
               <h3 className="text-[15px] font-semibold text-text-primary mb-1.5">Card {i}</h3>
-              <p className="text-sm text-text-secondary">Card content</p>
+              <p className="text-sm text-text-secondary">Glass card content</p>
             </Card>
           ))}
+        </div>
+      </ComponentPreview>
+
+      <ComponentPreview title="Logic States (v1.1)" description="Contextual border coloring based on functional state.">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 w-full">
+          <Card state="active" hover={false}>
+            <h3 className="text-[15px] font-semibold text-brand-primary mb-1">Active</h3>
+            <p className="text-sm text-text-secondary">Cyan border — active signals</p>
+          </Card>
+          <Card state="success" hover={false}>
+            <h3 className="text-[15px] font-semibold text-logic-lime mb-1">Success</h3>
+            <p className="text-sm text-text-secondary">Lime border — compiled outputs</p>
+          </Card>
+          <Card state="trigger" hover={false}>
+            <h3 className="text-[15px] font-semibold text-logic-red mb-1">Trigger</h3>
+            <p className="text-sm text-text-secondary">Red border — carry bits, alerts</p>
+          </Card>
+          <Card state="neutral" hover={false}>
+            <h3 className="text-[15px] font-semibold text-text-secondary mb-1">Neutral</h3>
+            <p className="text-sm text-text-secondary">Subtle border — default state</p>
+          </Card>
+          <Card state="muted" hover={false}>
+            <h3 className="text-[15px] font-semibold text-logic-slate mb-1">Muted</h3>
+            <p className="text-sm text-text-secondary">Inactive gates, PAD values</p>
+          </Card>
         </div>
       </ComponentPreview>
 
@@ -91,7 +116,7 @@ function MyComponent() {
         <h2 className="text-lg font-semibold text-text-primary mb-4 tracking-tight">Best Practices</h2>
         <div className="space-y-2.5">
           <div className="p-4 rounded-xl" style={{ background: 'var(--success-bg)', border: '1px solid var(--success-border)' }}>
-            <p className="text-sm text-text-primary">Group logically related information together in cards.</p>
+            <p className="text-sm text-text-primary">Group logically related information together in glass cards.</p>
           </div>
           <div className="p-4 rounded-xl" style={{ background: 'var(--success-bg)', border: '1px solid var(--success-border)' }}>
             <p className="text-sm text-text-primary">Keep card content scannable and well-structured.</p>

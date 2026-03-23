@@ -19,11 +19,11 @@ export const Switch = forwardRef<HTMLInputElement, SwitchProps>(
           <div
             className={clsx(
               'w-11 h-6 rounded-full transition-all duration-300 ease-out',
-              'bg-text-tertiary/30',
-              'peer-checked:bg-brand-primary',
+              'bg-bg-elevated border border-text-tertiary/40',
+              'peer-checked:bg-brand-primary peer-checked:border-brand-primary peer-checked:shadow-glow',
               'peer-focus-visible:ring-2 peer-focus-visible:ring-brand-primary/30 peer-focus-visible:ring-offset-1 peer-focus-visible:ring-offset-bg-primary',
               'peer-disabled:opacity-40 peer-disabled:cursor-not-allowed',
-              'group-hover:bg-text-tertiary/40 peer-checked:group-hover:bg-brand-primary-hover',
+              'group-hover:border-text-secondary/50 peer-checked:group-hover:bg-brand-primary-hover',
               className
             )}
           />

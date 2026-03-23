@@ -22,7 +22,7 @@ export function Avatar({ src, alt, size = 'md', fallback, className, ...props }:
     <div
       className={clsx(
         'rounded-full flex items-center justify-center font-semibold overflow-hidden',
-        'bg-gradient-to-br from-brand-primary/80 to-brand-secondary/80',
+        'bg-gradient-to-br from-cyan-500/80 to-cyan-400/80',
         'text-white ring-2 ring-bg-primary',
         sizeClasses[size],
         className

@@ -104,11 +104,11 @@ function MyComponent() {
           <p className="text-sm text-text-secondary mb-4">Breadcrumb consists of 2 sub-components:</p>
           <ul className="space-y-2.5 text-sm text-text-secondary">
             <li className="flex items-start gap-2.5">
-              <code className="text-brand-primary bg-bg-primary px-2 py-0.5 rounded-md text-[13px] font-medium">Breadcrumb</code>
+              <code className="text-brand-primary bg-bg-tertiary px-2 py-0.5 rounded-md text-[13px] font-medium border border-border-primary">Breadcrumb</code>
               <span>Container component with nav role.</span>
             </li>
             <li className="flex items-start gap-2.5">
-              <code className="text-brand-primary bg-bg-primary px-2 py-0.5 rounded-md text-[13px] font-medium">BreadcrumbItem</code>
+              <code className="text-brand-primary bg-bg-tertiary px-2 py-0.5 rounded-md text-[13px] font-medium border border-border-primary">BreadcrumbItem</code>
               <span>Individual path segment — supports href and active props.</span>
             </li>
           </ul>

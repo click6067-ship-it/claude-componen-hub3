@@ -2,7 +2,7 @@ import { HTMLAttributes, ReactNode } from 'react';
 import clsx from 'clsx';
 
 export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
-  variant?: 'default' | 'success' | 'warning' | 'error' | 'info';
+  variant?: 'default' | 'success' | 'warning' | 'error' | 'info' | 'lime' | 'trigger' | 'muted';
   children: ReactNode;
 }
 
@@ -22,6 +22,12 @@ export function Badge({ variant = 'default', className, children, ...props }: Ba
             variant === 'error',
           'bg-brand-info/10 text-brand-info':
             variant === 'info',
+          'bg-logic-lime-bg text-logic-lime':
+            variant === 'lime',
+          'bg-logic-red-bg text-logic-red':
+            variant === 'trigger',
+          'bg-logic-slate-bg text-logic-slate':
+            variant === 'muted',
         },
         className
       )}

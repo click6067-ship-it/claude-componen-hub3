@@ -40,7 +40,7 @@ export function CodeBlock({
   return (
     <div className="rounded-xl border border-border-primary bg-bg-code overflow-hidden">
       {(title || langLabel) && (
-        <div className="flex items-center justify-between px-4 py-2.5 border-b border-border-primary bg-bg-secondary">
+        <div className="flex items-center justify-between px-4 py-2.5 border-b border-border-primary bg-bg-tertiary">
           <span className="text-[11px] font-medium text-text-tertiary uppercase tracking-wider">
             {title || langLabel}
           </span>
@@ -83,7 +83,7 @@ export function CodeTabs({ tabs }: CodeTabsProps) {
 
   return (
     <div className="rounded-xl border border-border-primary overflow-hidden bg-bg-code">
-      <div className="flex items-center justify-between px-2 py-1.5 bg-bg-secondary border-b border-border-primary">
+      <div className="flex items-center justify-between px-2 py-1.5 bg-bg-tertiary border-b border-border-primary">
         <div className="flex gap-0.5">
           {tabs.map((tab, index) => (
             <button
@@ -92,7 +92,7 @@ export function CodeTabs({ tabs }: CodeTabsProps) {
               className={clsx(
                 'px-3.5 py-1.5 text-[12px] font-medium rounded-lg transition-all duration-200',
                 activeTab === index
-                  ? 'bg-bg-code text-text-primary shadow-sm'
+                  ? 'bg-bg-secondary text-text-primary shadow-sm'
                   : 'text-text-tertiary hover:text-text-secondary'
               )}
             >

@@ -23,7 +23,7 @@ function NavItemComponent({ item, depth = 0, onNavigate }: { item: NavItem; dept
           className={clsx(
             'w-full flex items-center gap-2 py-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] transition-colors duration-200',
             depth === 0
-              ? 'text-text-tertiary hover:text-text-secondary'
+              ? 'text-text-tertiary hover:text-brand-secondary'
               : 'text-text-tertiary hover:text-text-secondary pl-0'
           )}
           style={{ paddingLeft: depth > 0 ? `${(depth - 1) * 12 + 4}px` : undefined }}
@@ -63,12 +63,12 @@ function NavItemComponent({ item, depth = 0, onNavigate }: { item: NavItem; dept
           'relative block py-1.5 text-[13px] rounded-lg transition-all duration-200 mb-0.5',
           isActive
             ? 'text-brand-primary font-medium'
-            : 'text-text-secondary hover:text-text-primary'
+            : 'text-text-secondary hover:text-text-primary hover:pl-1'
         )}
         style={{ paddingLeft: `${Math.max((depth - 1) * 12, 0) + 12}px` }}
       >
         {isActive && (
-          <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-4 rounded-full bg-brand-primary" />
+          <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[3px] h-4 rounded-full bg-brand-primary shadow-[0_0_8px_rgba(6,182,212,0.4)]" />
         )}
         {item.label}
       </Link>
@@ -84,7 +84,7 @@ export function Sidebar({ isOpen, onClose }: SidebarProps) {
       {/* Mobile Overlay */}
       {isOpen && (
         <div
-          className="fixed inset-0 bg-black/40 backdrop-blur-sm z-[199] lg:hidden transition-opacity"
+          className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[199] lg:hidden transition-opacity"
           onClick={onClose}
         />
       )}

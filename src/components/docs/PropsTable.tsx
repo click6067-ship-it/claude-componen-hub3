@@ -14,7 +14,7 @@ export function PropsTable({ data }: PropsTableProps) {
     <div className="overflow-x-auto mb-10 rounded-xl border border-border-primary">
       <table className="w-full border-collapse">
         <thead>
-          <tr className="border-b border-border-primary bg-bg-secondary">
+          <tr className="border-b border-border-primary bg-bg-tertiary">
             <th className="px-5 py-3 text-left text-[11px] font-semibold text-text-tertiary uppercase tracking-wider">
               Prop
             </th>

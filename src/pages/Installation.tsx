@@ -29,7 +29,7 @@ export default {
   },
 };`;
 
-  const themeSetup = `// Add to your root HTML file
+  const themeSetup = `<!-- Yongha Design System: Dark-only -->
 <html data-theme="dark">
   <!-- Your app -->
 </html>`;
@@ -100,7 +100,7 @@ export default {
           Theme Setup
         </h2>
         <p className="text-sm text-text-secondary mb-5">
-          Add the data-theme attribute to enable dark/light theming.
+          The Yongha Design System uses a premium dark-only theme. Add the data-theme attribute to enable it.
         </p>
         <CodeBlock code={themeSetup} language="html" />
       </section>
@@ -110,7 +110,7 @@ export default {
         <h2 className="text-lg font-semibold text-text-primary mb-4 tracking-tight">
           Requirements
         </h2>
-        <div className="p-5 rounded-2xl bg-bg-secondary border border-border-primary">
+        <div className="p-5 rounded-2xl border border-border-primary glass-card">
           <ul className="space-y-3">
             {requirements.map((req) => (
               <li key={req} className="flex items-center gap-3 text-sm text-text-secondary">
@@ -130,7 +130,7 @@ export default {
         <div className="grid gap-3 md:grid-cols-2">
           <Link
             to="/quick-start"
-            className="group p-5 rounded-2xl bg-bg-secondary border border-border-primary hover:border-border-hover transition-all duration-300 block"
+            className="group p-5 rounded-2xl border border-border-primary hover:border-border-hover transition-all duration-300 block glass-card glass-sweep"
           >
             <div className="flex items-center justify-between mb-2">
               <h3 className="text-[15px] font-semibold text-text-primary">Quick Start</h3>
@@ -141,7 +141,7 @@ export default {
 
           <Link
             to="/components/button"
-            className="group p-5 rounded-2xl bg-bg-secondary border border-border-primary hover:border-border-hover transition-all duration-300 block"
+            className="group p-5 rounded-2xl border border-border-primary hover:border-border-hover transition-all duration-300 block glass-card glass-sweep"
           >
             <div className="flex items-center justify-between mb-2">
               <h3 className="text-[15px] font-semibold text-text-primary">Components</h3>

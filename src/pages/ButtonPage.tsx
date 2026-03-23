@@ -21,13 +21,13 @@ function MyComponent() {
   );
 }`;
 
-  const variantsCode = `// Primary Button
+  const variantsCode = `// Primary Button — Electric Cyan
 <Button variant="primary">Primary Button</Button>
 
-// Secondary Button
+// Secondary Button — Glass outline
 <Button variant="secondary">Secondary Button</Button>
 
-// Ghost Button
+// Ghost Button — Transparent
 <Button variant="ghost">Ghost Button</Button>`;
 
   const sizesCode = `// Small
@@ -43,7 +43,7 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Button</h1>
       <p className="text-text-secondary mb-12">
-        Interactive element for triggering actions. Supports multiple variants and sizes.
+        Interactive element for triggering actions. Electric Cyan primary with glass-style variants.
       </p>
 
       <ComponentPreview title="Variants" description="Available button style variants." code={variantsCode}>
@@ -52,7 +52,7 @@ function MyComponent() {
         <Button variant="ghost">Ghost</Button>
       </ComponentPreview>
 
-      <ComponentPreview title="Sizes" description="Available button sizes." code={sizesCode}>
+      <ComponentPreview title="Sizes" description="Available button sizes on the 8px grid." code={sizesCode}>
         <Button size="sm">Small</Button>
         <Button size="md">Medium</Button>
         <Button size="lg">Large</Button>

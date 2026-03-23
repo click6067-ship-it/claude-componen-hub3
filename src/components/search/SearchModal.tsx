@@ -104,10 +104,18 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
       {/* Modal */}
       <div className="fixed inset-0 flex items-start justify-center pt-[15vh] z-[999] pointer-events-none">
-        <div className="w-full max-w-lg mx-4 bg-bg-elevated border border-border-primary rounded-2xl shadow-xl overflow-hidden pointer-events-auto animate-scale-in">
+        <div
+          className="w-full max-w-lg mx-4 border border-border-primary rounded-2xl shadow-xl overflow-hidden pointer-events-auto animate-scale-in"
+          style={{
+            background: 'var(--glass-bg)',
+            backdropFilter: 'blur(20px)',
+            WebkitBackdropFilter: 'blur(20px)',
+            boxShadow: '0 0 40px rgba(6, 182, 212, 0.06), 0 24px 48px -12px rgba(0, 0, 0, 0.8)',
+          }}
+        >
           {/* Search Input */}
           <div className="flex items-center gap-3 px-5 py-4 border-b border-border-primary">
-            <Search className="w-4 h-4 text-text-tertiary flex-shrink-0" />
+            <Search className="w-4 h-4 text-brand-primary flex-shrink-0" />
             <input
               ref={inputRef}
               type="text"

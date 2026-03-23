@@ -36,7 +36,7 @@ function ScrollToTop() {
 function NotFound() {
   return (
     <div className="flex flex-col items-center justify-center min-h-[60vh] text-center animate-fade-in">
-      <div className="text-7xl font-extrabold bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-transparent mb-4">
+      <div className="text-7xl font-extrabold bg-gradient-to-r from-cyan-400 to-cyan-600 bg-clip-text text-transparent mb-4">
         404
       </div>
       <p className="text-text-secondary mb-8">

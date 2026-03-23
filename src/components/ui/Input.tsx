@@ -19,12 +19,12 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         <input
           ref={ref}
           className={clsx(
-            'w-full px-4 py-2.5 text-sm rounded-xl bg-bg-secondary text-text-primary border transition-all duration-200',
+            'w-full px-4 py-2.5 text-sm rounded-xl bg-bg-input text-text-primary border transition-all duration-200',
             'placeholder:text-text-tertiary',
             'focus:outline-none focus:ring-2',
             error
               ? 'border-brand-error/50 focus:border-brand-error focus:ring-brand-error/20'
-              : 'border-border-primary hover:border-border-hover focus:border-brand-primary focus:ring-brand-primary/20',
+              : 'border-border-primary hover:border-border-hover focus:border-brand-primary focus:ring-brand-primary/20 focus:shadow-glow',
             'disabled:opacity-40 disabled:cursor-not-allowed',
             className
           )}

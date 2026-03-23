@@ -19,11 +19,11 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(
           />
           <div
             className={clsx(
-              'w-[18px] h-[18px] rounded-md border-2 transition-all duration-200',
-              'peer-checked:bg-brand-primary peer-checked:border-brand-primary',
+              'w-[18px] h-[18px] rounded-md border-2 transition-all duration-200 bg-bg-elevated',
+              'peer-checked:bg-brand-primary peer-checked:border-brand-primary peer-checked:shadow-glow',
               'peer-focus-visible:ring-2 peer-focus-visible:ring-brand-primary/30 peer-focus-visible:ring-offset-1 peer-focus-visible:ring-offset-bg-primary',
               'peer-disabled:opacity-40 peer-disabled:cursor-not-allowed',
-              'border-text-tertiary group-hover:border-text-secondary',
+              'border-text-tertiary/40 group-hover:border-brand-secondary',
               className
             )}
           />

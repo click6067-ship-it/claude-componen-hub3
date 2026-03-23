@@ -31,7 +31,7 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Avatar</h1>
       <p className="text-text-secondary mb-12">
-        Visual representation of a user or entity.
+        Visual representation of a user with cyan gradient fallback.
       </p>
 
       <ComponentPreview title="Sizes" description="Available avatar sizes." code={sizesCode}>
@@ -66,7 +66,7 @@ function MyComponent() {
       </ComponentPreview>
 
       <ComponentPreview title="In Context" description="Real-world usage example.">
-        <div className="max-w-sm p-5 rounded-xl border border-border-primary">
+        <div className="max-w-sm p-5 rounded-xl border border-border-primary glass-card">
           <div className="flex items-center gap-3 mb-3">
             <Avatar src="https://i.pravatar.cc/150?img=9" alt="Jane Cooper" />
             <div>

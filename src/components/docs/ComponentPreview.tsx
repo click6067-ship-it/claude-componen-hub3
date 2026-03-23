@@ -28,17 +28,17 @@ export function ComponentPreview({
           )}
         </div>
       )}
-      <div className="rounded-2xl border border-border-primary overflow-hidden">
+      <div className="rounded-2xl border border-border-primary overflow-hidden glow-hover">
         {/* Toolbar */}
         {code && (
-          <div className="flex items-center justify-between px-4 py-2 border-b border-border-primary bg-bg-secondary">
+          <div className="flex items-center justify-between px-4 py-2 border-b border-border-primary bg-bg-tertiary">
             <div className="flex items-center gap-0.5 p-0.5 rounded-lg bg-bg-tertiary">
               <button
                 onClick={() => setView('preview')}
                 className={clsx(
                   'flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[12px] font-medium transition-all duration-200',
                   view === 'preview'
-                    ? 'bg-bg-primary text-text-primary shadow-sm'
+                    ? 'bg-bg-secondary text-brand-primary shadow-sm'
                     : 'text-text-tertiary hover:text-text-secondary'
                 )}
               >
@@ -50,7 +50,7 @@ export function ComponentPreview({
                 className={clsx(
                   'flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[12px] font-medium transition-all duration-200',
                   view === 'code'
-                    ? 'bg-bg-primary text-text-primary shadow-sm'
+                    ? 'bg-bg-secondary text-brand-primary shadow-sm'
                     : 'text-text-tertiary hover:text-text-secondary'
                 )}
               >
@@ -64,12 +64,12 @@ export function ComponentPreview({
 
         {/* Content */}
         {view === 'preview' ? (
-          <div className="min-h-[200px] p-12 bg-bg-primary flex items-center justify-center relative">
-            {/* Subtle grid pattern */}
+          <div className="min-h-[200px] p-12 bg-bg-secondary flex items-center justify-center relative">
+            {/* Subtle dot grid pattern */}
             <div
-              className="absolute inset-0 opacity-[0.03]"
+              className="absolute inset-0 opacity-[0.02]"
               style={{
-                backgroundImage: 'radial-gradient(circle, var(--text-primary) 1px, transparent 1px)',
+                backgroundImage: 'radial-gradient(circle, #06b6d4 1px, transparent 1px)',
                 backgroundSize: '24px 24px',
               }}
             />

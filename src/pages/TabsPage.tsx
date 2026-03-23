@@ -99,15 +99,15 @@ function MyComponent() {
                 Welcome to your project dashboard. Here you can see an overview of your project's status.
               </p>
               <div className="grid grid-cols-3 gap-3">
-                <div className="p-3 rounded-xl bg-bg-secondary text-center">
+                <div className="p-3 rounded-xl bg-bg-secondary text-center border border-border-primary shadow-sm">
                   <div className="text-xl font-bold text-text-primary">24</div>
                   <div className="text-[11px] text-text-tertiary mt-0.5">Total Tasks</div>
                 </div>
-                <div className="p-3 rounded-xl bg-bg-secondary text-center">
+                <div className="p-3 rounded-xl bg-bg-secondary text-center border border-border-primary shadow-sm">
                   <div className="text-xl font-bold text-brand-success">18</div>
                   <div className="text-[11px] text-text-tertiary mt-0.5">Completed</div>
                 </div>
-                <div className="p-3 rounded-xl bg-bg-secondary text-center">
+                <div className="p-3 rounded-xl bg-bg-secondary text-center border border-border-primary shadow-sm">
                   <div className="text-xl font-bold text-brand-warning">6</div>
                   <div className="text-[11px] text-text-tertiary mt-0.5">Pending</div>
                 </div>
@@ -147,7 +147,7 @@ function MyComponent() {
               { code: 'TabsContent', desc: 'Content panel — linked by value.' },
             ].map((item) => (
               <li key={item.code} className="flex items-start gap-2.5">
-                <code className="text-brand-primary bg-bg-primary px-2 py-0.5 rounded-md text-[13px] font-medium">{item.code}</code>
+                <code className="text-brand-primary bg-bg-tertiary px-2 py-0.5 rounded-md text-[13px] font-medium border border-border-primary">{item.code}</code>
                 <span>{item.desc}</span>
               </li>
             ))}

@@ -36,7 +36,7 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Switch</h1>
       <p className="text-text-secondary mb-12">
-        Toggle component for settings that apply immediately.
+        Toggle component with Electric Cyan active glow for settings that apply immediately.
       </p>
 
       <ComponentPreview title="Basic Switch" description="A basic switch." code={basicCode}>

@@ -3,9 +3,9 @@ import { CodeBlock } from '@/components/docs/CodeBlock';
 export function SpacingPage() {
   const usage = `/* CSS */
 .my-component {
-  padding: 1rem; /* 16px */
-  margin-bottom: 1.5rem; /* 24px */
-  gap: 0.5rem; /* 8px */
+  padding: 1rem; /* 16px — 2 grid units */
+  margin-bottom: 1.5rem; /* 24px — 3 grid units */
+  gap: 0.5rem; /* 8px — 1 grid unit */
 }
 
 /* Tailwind */
@@ -14,33 +14,33 @@ export function SpacingPage() {
 </div>`;
 
   const spacingScale = [
-    { name: '0', value: '0px', rem: '0' },
-    { name: '1', value: '4px', rem: '0.25rem' },
-    { name: '2', value: '8px', rem: '0.5rem' },
-    { name: '3', value: '12px', rem: '0.75rem' },
-    { name: '4', value: '16px', rem: '1rem' },
-    { name: '5', value: '20px', rem: '1.25rem' },
-    { name: '6', value: '24px', rem: '1.5rem' },
-    { name: '8', value: '32px', rem: '2rem' },
-    { name: '10', value: '40px', rem: '2.5rem' },
-    { name: '12', value: '48px', rem: '3rem' },
-    { name: '16', value: '64px', rem: '4rem' },
-    { name: '20', value: '80px', rem: '5rem' },
-    { name: '24', value: '96px', rem: '6rem' },
+    { name: '0', value: '0px', rem: '0', grid: '0' },
+    { name: '1', value: '4px', rem: '0.25rem', grid: '0.5' },
+    { name: '2', value: '8px', rem: '0.5rem', grid: '1' },
+    { name: '3', value: '12px', rem: '0.75rem', grid: '1.5' },
+    { name: '4', value: '16px', rem: '1rem', grid: '2' },
+    { name: '5', value: '20px', rem: '1.25rem', grid: '2.5' },
+    { name: '6', value: '24px', rem: '1.5rem', grid: '3' },
+    { name: '8', value: '32px', rem: '2rem', grid: '4' },
+    { name: '10', value: '40px', rem: '2.5rem', grid: '5' },
+    { name: '12', value: '48px', rem: '3rem', grid: '6' },
+    { name: '16', value: '64px', rem: '4rem', grid: '8' },
+    { name: '20', value: '80px', rem: '5rem', grid: '10' },
+    { name: '24', value: '96px', rem: '6rem', grid: '12' },
   ];
 
   return (
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Spacing</h1>
       <p className="text-text-secondary mb-12">
-        A consistent 4px-based spacing system for visual harmony.
+        8px-grid spacing system for Apple-style intuitive layouts and visual harmony.
       </p>
 
       {/* Spacing Scale */}
       <section className="mb-14">
-        <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Spacing Scale</h2>
+        <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">8px Grid Scale</h2>
         <p className="text-sm text-text-secondary mb-6">
-          All spacing values are multiples of 4px, ensuring visual consistency.
+          All spacing values are based on an 8px grid unit, ensuring consistent visual rhythm.
         </p>
         <div className="space-y-2">
           {spacingScale.map((space) => (
@@ -50,6 +50,7 @@ export function SpacingPage() {
                   <code className="text-[13px] font-mono text-brand-primary font-semibold w-6">{space.name}</code>
                   <span className="text-sm text-text-secondary">{space.value}</span>
                   <span className="text-[12px] text-text-tertiary">({space.rem})</span>
+                  <span className="text-[11px] text-brand-primary/60 font-mono">{space.grid} grid</span>
                 </div>
                 <div className="flex gap-3 text-[11px] font-mono text-text-disabled">
                   <span>p-{space.name}</span>
@@ -74,10 +75,10 @@ export function SpacingPage() {
         <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Padding Examples</h2>
         <div className="space-y-3">
           {[
-            { cls: 'p-2', label: 'p-2 (8px)' },
-            { cls: 'p-4', label: 'p-4 (16px)' },
-            { cls: 'p-6', label: 'p-6 (24px)' },
-            { cls: 'p-8', label: 'p-8 (32px)' },
+            { cls: 'p-2', label: 'p-2 (8px) — 1 grid unit' },
+            { cls: 'p-4', label: 'p-4 (16px) — 2 grid units' },
+            { cls: 'p-6', label: 'p-6 (24px) — 3 grid units' },
+            { cls: 'p-8', label: 'p-8 (32px) — 4 grid units' },
           ].map((item) => (
             <div key={item.cls} className="border border-border-primary rounded-xl">
               <div className={`${item.cls} bg-bg-secondary rounded-xl`}>
@@ -93,13 +94,13 @@ export function SpacingPage() {
       {/* Margin Examples */}
       <section className="mb-14">
         <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Margin Examples</h2>
-        <div className="p-6 rounded-2xl border border-border-primary bg-bg-secondary">
+        <div className="p-6 rounded-2xl border border-border-primary glass-card">
           <div className="space-y-0">
             {[
-              { cls: 'mb-2', label: 'mb-2 (8px)' },
-              { cls: 'mb-4', label: 'mb-4 (16px)' },
-              { cls: 'mb-6', label: 'mb-6 (24px)' },
-              { cls: 'mb-8', label: 'mb-8 (32px)' },
+              { cls: 'mb-2', label: 'mb-2 (8px) — 1 grid unit' },
+              { cls: 'mb-4', label: 'mb-4 (16px) — 2 grid units' },
+              { cls: 'mb-6', label: 'mb-6 (24px) — 3 grid units' },
+              { cls: 'mb-8', label: 'mb-8 (32px) — 4 grid units' },
             ].map((item) => (
               <div key={item.cls} className={`${item.cls} p-3 bg-brand-primary/10 text-text-primary text-sm rounded-lg`}>
                 {item.label}
@@ -117,11 +118,11 @@ export function SpacingPage() {
         <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Gap Examples</h2>
         <div className="space-y-4">
           {[
-            { cls: 'gap-2', label: 'gap-2 (8px)' },
-            { cls: 'gap-4', label: 'gap-4 (16px)' },
-            { cls: 'gap-6', label: 'gap-6 (24px)' },
+            { cls: 'gap-2', label: 'gap-2 (8px) — 1 grid unit' },
+            { cls: 'gap-4', label: 'gap-4 (16px) — 2 grid units' },
+            { cls: 'gap-6', label: 'gap-6 (24px) — 3 grid units' },
           ].map((item) => (
-            <div key={item.cls} className="p-6 rounded-2xl border border-border-primary bg-bg-secondary">
+            <div key={item.cls} className="p-6 rounded-2xl border border-border-primary glass-card">
               <p className="text-[12px] text-text-tertiary mb-3 font-medium">{item.label}</p>
               <div className={`flex ${item.cls}`}>
                 {[1, 2, 3, 4].map((i) => (
@@ -143,17 +144,17 @@ export function SpacingPage() {
             {
               title: 'Component Spacing',
               items: [
-                'Button padding: px-5 py-2.5 (20px x 10px)',
+                'Button padding: px-5 py-2 (20px x 8px)',
                 'Input padding: px-4 py-2.5 (16px x 10px)',
-                'Card padding: p-6 (24px)',
+                'Card padding: p-6 (24px) — 3 grid units',
               ],
             },
             {
               title: 'Section Spacing',
               items: [
-                'Between sections: mb-14 (56px)',
+                'Between sections: mb-14 (56px) — 7 grid units',
                 'Between elements: mb-4 or mb-5 (16-20px)',
-                'Between paragraphs: mb-4 (16px)',
+                'Between paragraphs: mb-4 (16px) — 2 grid units',
               ],
             },
             {
@@ -170,7 +171,7 @@ export function SpacingPage() {
               <ul className="text-sm text-text-secondary space-y-1.5">
                 {section.items.map((item) => (
                   <li key={item} className="flex items-start gap-2">
-                    <span className="w-1 h-1 rounded-full bg-text-tertiary mt-2 flex-shrink-0" />
+                    <span className="w-1 h-1 rounded-full bg-brand-primary mt-2 flex-shrink-0" />
                     {item}
                   </li>
                 ))}

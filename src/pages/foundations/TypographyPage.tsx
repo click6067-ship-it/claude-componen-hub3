@@ -1,11 +1,13 @@
 import { CodeBlock } from '@/components/docs/CodeBlock';
 
 export function TypographyPage() {
-  const fontStack = `font-family: 'Inter', -apple-system, BlinkMacSystemFont,
-  'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;`;
+  const fontStack = `/* Body & UI */
+font-family: 'Inter', system-ui, -apple-system,
+  BlinkMacSystemFont, 'Segoe UI', sans-serif;`;
 
-  const monoStack = `font-family: 'JetBrains Mono', 'SF Mono', Monaco,
-  'Cascadia Code', 'Roboto Mono', Consolas, monospace;`;
+  const monoStack = `/* Code & Technical */
+font-family: 'JetBrains Mono', ui-monospace,
+  'SF Mono', Monaco, 'Cascadia Code', monospace;`;
 
   const usage = `/* CSS */
 h1 {
@@ -23,23 +25,23 @@ h1 {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Typography</h1>
       <p className="text-text-secondary mb-12">
-        A type system designed for readability and visual hierarchy.
+        Clean sans-serif for readability and sharp monospaced fonts for a high-end developer aesthetic.
       </p>
 
       {/* Font Families */}
       <section className="mb-14">
         <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Font Families</h2>
         <div className="space-y-4">
-          <div className="p-6 rounded-2xl border border-border-primary bg-bg-secondary">
-            <span className="text-[11px] font-semibold text-text-tertiary uppercase tracking-wider mb-3 block">Sans-serif (Default)</span>
+          <div className="p-6 rounded-2xl border border-border-primary glass-card">
+            <span className="text-[11px] font-semibold text-brand-primary uppercase tracking-wider mb-3 block">Inter — Body & UI</span>
             <p className="text-2xl text-text-primary mb-5 tracking-tight">
               The quick brown fox jumps over the lazy dog
             </p>
             <CodeBlock code={fontStack} language="css" />
           </div>
 
-          <div className="p-6 rounded-2xl border border-border-primary bg-bg-secondary">
-            <span className="text-[11px] font-semibold text-text-tertiary uppercase tracking-wider mb-3 block">Monospace (Code)</span>
+          <div className="p-6 rounded-2xl border border-border-primary glass-card">
+            <span className="text-[11px] font-semibold text-brand-primary uppercase tracking-wider mb-3 block">JetBrains Mono — Code & Technical</span>
             <p className="text-2xl text-text-primary mb-5 font-mono">
               The quick brown fox jumps over the lazy dog
             </p>
@@ -113,7 +115,7 @@ h1 {
       {/* Scale in Action */}
       <section className="mb-14">
         <h2 className="text-lg font-semibold text-text-primary mb-5 tracking-tight">Typography Scale</h2>
-        <div className="p-8 rounded-2xl border border-border-primary bg-bg-secondary space-y-3">
+        <div className="p-8 rounded-2xl border border-border-primary glass-card space-y-3">
           <h1 className="text-4xl font-bold text-text-primary tracking-tight">Heading 1</h1>
           <h2 className="text-3xl font-semibold text-text-primary tracking-tight">Heading 2</h2>
           <h3 className="text-2xl font-semibold text-text-primary">Heading 3</h3>
@@ -124,8 +126,8 @@ h1 {
           <p className="text-sm text-text-tertiary">
             Small text uses text-sm (14px) for captions and secondary information.
           </p>
-          <code className="text-[13px] font-mono text-brand-primary bg-bg-primary px-2.5 py-1 rounded-lg inline-block">
-            Code uses monospace font
+          <code className="text-[13px] font-mono text-brand-primary bg-bg-secondary px-2.5 py-1 rounded-lg inline-block border border-border-primary">
+            Code uses JetBrains Mono
           </code>
         </div>
       </section>

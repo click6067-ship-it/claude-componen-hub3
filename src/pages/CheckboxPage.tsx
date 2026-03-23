@@ -36,7 +36,7 @@ function MyComponent() {
     <div className="max-w-4xl animate-fade-in">
       <h1 className="text-3xl font-bold text-text-primary tracking-tight mb-3">Checkbox</h1>
       <p className="text-text-secondary mb-12">
-        Input component for selecting or deselecting options.
+        Input component with Electric Cyan check state and glow effect.
       </p>
 
       <ComponentPreview title="Basic Checkbox" description="A basic checkbox." code={basicCode}>
