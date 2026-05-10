@@ -1,0 +1,386 @@
+/* ============================================
+   YONGHA BRAND DESIGN SYSTEM v1.3
+   Final Synchronized — Premium Dark & Cyan
+   Inspired by Apple Glassmorphism & AI Interfaces
+   ============================================ */
+
+/* Dark Theme */
+:root[data-theme="dark"] {
+  /* Background Colors */
+  --bg-primary: #000000;
+  --bg-secondary: #0d1424;
+  --bg-tertiary: #0a1020;
+  --bg-elevated: #141e33;
+  --bg-input: #010410;
+  --bg-code: #010410;
+  --bg-inline-code: rgba(6, 182, 212, 0.08);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+
+  /* Text Colors — Silver Cloud hierarchy */
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-disabled: #374151;
+  --text-inverse: #020617;
+  --text-link: #06b6d4;
+  --text-link-hover: #22d3ee;
+
+  /* Border Colors — Subtle glass edges */
+  --border-primary: rgba(255, 255, 255, 0.06);
+  --border-secondary: rgba(255, 255, 255, 0.03);
+  --border-hover: rgba(6, 182, 212, 0.30);
+  --border-focus: #06b6d4;
+  --border-divider: rgba(255, 255, 255, 0.06);
+
+  /* Brand Colors — Electric Cyan accent system */
+  --brand-primary: #06b6d4;
+  --brand-primary-hover: #0891b2;
+  --brand-primary-active: #0e7490;
+  --brand-secondary: #22d3ee;
+  --brand-success: #34d399;
+  --brand-warning: #fbbf24;
+  --brand-error: #f87171;
+  --brand-info: #60a5fa;
+
+  /* Logic State Colors — Functional States */
+  --logic-lime: #a3e635;
+  --logic-red: #f87171;
+  --logic-slate: #4b5563;
+  --logic-lime-bg: rgba(163, 230, 53, 0.08);
+  --logic-lime-border: rgba(163, 230, 53, 0.30);
+  --logic-red-bg: rgba(248, 113, 113, 0.08);
+  --logic-red-border: rgba(248, 113, 113, 0.30);
+  --logic-slate-bg: rgba(75, 85, 99, 0.15);
+  --logic-slate-border: rgba(75, 85, 99, 0.30);
+
+  /* Contextual Border States */
+  --border-active: rgba(6, 182, 212, 0.30);
+  --border-trigger: rgba(248, 113, 113, 0.30);
+  --border-neutral: rgba(255, 255, 255, 0.06);
+
+  /* Semantic Colors */
+  --success-bg: rgba(52, 211, 153, 0.08);
+  --success-border: rgba(52, 211, 153, 0.20);
+  --success-text: #6ee7b7;
+  --warning-bg: rgba(251, 191, 36, 0.08);
+  --warning-border: rgba(251, 191, 36, 0.20);
+  --warning-text: #fde68a;
+  --error-bg: rgba(248, 113, 113, 0.08);
+  --error-border: rgba(248, 113, 113, 0.20);
+  --error-text: #fca5a5;
+  --info-bg: rgba(96, 165, 250, 0.08);
+  --info-border: rgba(96, 165, 250, 0.20);
+  --info-text: #93c5fd;
+
+  /* Shadows — Deep with Cyan Glow */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 16px 32px -8px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 20px rgba(6, 182, 212, 0.08);
+  --shadow-glow-md: 0 0 30px rgba(6, 182, 212, 0.12);
+  --shadow-glow-lg: 0 0 40px rgba(6, 182, 212, 0.18);
+
+  /* Glass Effect — Obsidian Glass */
+  --glass-bg: rgba(2, 6, 23, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+}
+
+/* Alias for :root default (always dark) */
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #0d1424;
+  --bg-tertiary: #0a1020;
+  --bg-elevated: #141e33;
+  --bg-input: #010410;
+  --bg-code: #010410;
+  --bg-inline-code: rgba(6, 182, 212, 0.08);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-disabled: #374151;
+  --text-inverse: #020617;
+  --text-link: #06b6d4;
+  --text-link-hover: #22d3ee;
+
+  --border-primary: rgba(255, 255, 255, 0.06);
+  --border-secondary: rgba(255, 255, 255, 0.03);
+  --border-hover: rgba(6, 182, 212, 0.30);
+  --border-focus: #06b6d4;
+  --border-divider: rgba(255, 255, 255, 0.06);
+
+  --brand-primary: #06b6d4;
+  --brand-primary-hover: #0891b2;
+  --brand-primary-active: #0e7490;
+  --brand-secondary: #22d3ee;
+  --brand-success: #34d399;
+  --brand-warning: #fbbf24;
+  --brand-error: #f87171;
+  --brand-info: #60a5fa;
+
+  --logic-lime: #a3e635;
+  --logic-red: #f87171;
+  --logic-slate: #4b5563;
+  --logic-lime-bg: rgba(163, 230, 53, 0.08);
+  --logic-lime-border: rgba(163, 230, 53, 0.30);
+  --logic-red-bg: rgba(248, 113, 113, 0.08);
+  --logic-red-border: rgba(248, 113, 113, 0.30);
+  --logic-slate-bg: rgba(75, 85, 99, 0.15);
+  --logic-slate-border: rgba(75, 85, 99, 0.30);
+
+  --border-active: rgba(6, 182, 212, 0.30);
+  --border-trigger: rgba(248, 113, 113, 0.30);
+  --border-neutral: rgba(255, 255, 255, 0.06);
+
+  --success-bg: rgba(52, 211, 153, 0.08);
+  --success-border: rgba(52, 211, 153, 0.20);
+  --success-text: #6ee7b7;
+  --warning-bg: rgba(251, 191, 36, 0.08);
+  --warning-border: rgba(251, 191, 36, 0.20);
+  --warning-text: #fde68a;
+  --error-bg: rgba(248, 113, 113, 0.08);
+  --error-border: rgba(248, 113, 113, 0.20);
+  --error-text: #fca5a5;
+  --info-bg: rgba(96, 165, 250, 0.08);
+  --info-border: rgba(96, 165, 250, 0.20);
+  --info-text: #93c5fd;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 16px 32px -8px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 20px rgba(6, 182, 212, 0.08);
+  --shadow-glow-md: 0 0 30px rgba(6, 182, 212, 0.12);
+  --shadow-glow-lg: 0 0 40px rgba(6, 182, 212, 0.18);
+
+  --glass-bg: rgba(2, 6, 23, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+}
+
+/* Global resets & base styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code {
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Monaco, 'Cascadia Code', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 182, 212, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.30);
+}
+
+/* Selection — Cyan highlight */
+::selection {
+  background: rgba(6, 182, 212, 0.25);
+  color: var(--text-primary);
+}
+
+/* ============================================
+   SIGNATURE ANIMATIONS (v1.3 timings)
+   ============================================ */
+
+/* Border-Trace: 2.8s rotating conic-gradient */
+.border-trace {
+  position: relative;
+  overflow: hidden;
+}
+
+.border-trace::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: conic-gradient(
+    from var(--border-angle, 0deg),
+    transparent 0%,
+    transparent 70%,
+    #22d3ee 78%,
+    #06b6d4 85%,
+    transparent 92%,
+    transparent 100%
+  );
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: border-rotate 2.8s linear infinite;
+}
+
+.border-trace:hover::before {
+  opacity: 1;
+}
+
+.border-trace::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: var(--bg-secondary);
+  border-radius: inherit;
+  z-index: -1;
+}
+
+@keyframes border-rotate {
+  to {
+    --border-angle: 360deg;
+  }
+}
+
+@supports not (background: conic-gradient(from 0deg, red, blue)) {
+  .border-trace::before {
+    background: linear-gradient(45deg, transparent, #06b6d4, transparent);
+  }
+}
+
+@property --border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+/* Diagonal Sweep: 0.7s light reflection */
+.glass-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-sweep::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.03),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0s;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.glass-sweep:hover::before {
+  left: 150%;
+  transition: left 0.7s ease;
+}
+
+/* Carry-Pulse: 1.5s soft breathing */
+@keyframes carry-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+.active-pulse {
+  animation: carry-pulse 1.5s ease-in-out infinite;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+}
+
+.glass-card {
+  background: #0d1424;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 20px rgba(6, 182, 212, 0.06);
+}
+
+/* Glow on hover */
+.glow-hover {
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.08);
+}
+
+/* ============================================
+   CONTEXTUAL STATE GLASS CARDS
+   ============================================ */
+
+.glass-card-active {
+  background: #0d1424;
+  border: 1px solid var(--border-active);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 20px rgba(6, 182, 212, 0.08);
+}
+
+.glass-card-trigger {
+  background: #0d1424;
+  border: 1px solid var(--border-trigger);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 20px rgba(248, 113, 113, 0.06);
+}
+
+.glass-card-neutral {
+  background: #0d1424;
+  border: 1px solid var(--border-neutral);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.glass-card-success {
+  background: #0d1424;
+  border: 1px solid var(--logic-lime-border);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 20px rgba(163, 230, 53, 0.06);
+}
+
+.glass-card-muted {
+  background: #0d1424;
+  border: 1px solid var(--logic-slate-border);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  opacity: 0.75;
+}
+
+/* ============================================
+   LAYERING HIERARCHY (v1.3)
+   L0: #000000   — Page void
+   L1: #0d1424   — Card body / #1e293b — Card header
+   L2: #0d1424   — Nested card body + brighter border
+   ============================================ */
+
+/* L2: Nested/child card — same bg, brighter border for elevation */
+.glass-card-nested {
+  background: #0d1424;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 12px rgba(6, 182, 212, 0.04);
+}
