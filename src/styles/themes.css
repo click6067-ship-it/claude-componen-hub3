@@ -1,0 +1,309 @@
+/* ============================================
+   YONGHA BRAND DESIGN SYSTEM v1.0
+   Premium Dark & Cyan Aesthetic
+   Inspired by Apple Glassmorphism & AI Interfaces
+   ============================================ */
+
+/* Dark Theme — Deep Space Navy */
+:root[data-theme="dark"] {
+  /* Background Colors — Deep space with subtle blue undertone */
+  --bg-primary: #0a0f1a;
+  --bg-secondary: #0d1424;
+  --bg-tertiary: #111827;
+  --bg-elevated: #131c2e;
+  --bg-code: #070b14;
+  --bg-inline-code: rgba(6, 182, 212, 0.08);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+
+  /* Text Colors — Silver Cloud hierarchy */
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-disabled: #374151;
+  --text-inverse: #0a0f1a;
+  --text-link: #06b6d4;
+  --text-link-hover: #22d3ee;
+
+  /* Border Colors — Subtle glass edges */
+  --border-primary: rgba(255, 255, 255, 0.06);
+  --border-secondary: rgba(255, 255, 255, 0.03);
+  --border-hover: rgba(6, 182, 212, 0.30);
+  --border-focus: #06b6d4;
+  --border-divider: rgba(255, 255, 255, 0.06);
+
+  /* Brand Colors — Electric Cyan accent system */
+  --brand-primary: #06b6d4;
+  --brand-primary-hover: #0891b2;
+  --brand-primary-active: #0e7490;
+  --brand-secondary: #22d3ee;
+  --brand-success: #34d399;
+  --brand-warning: #fbbf24;
+  --brand-error: #f87171;
+  --brand-info: #60a5fa;
+
+  /* Semantic Colors */
+  --success-bg: rgba(52, 211, 153, 0.08);
+  --success-border: rgba(52, 211, 153, 0.20);
+  --success-text: #6ee7b7;
+  --warning-bg: rgba(251, 191, 36, 0.08);
+  --warning-border: rgba(251, 191, 36, 0.20);
+  --warning-text: #fde68a;
+  --error-bg: rgba(248, 113, 113, 0.08);
+  --error-border: rgba(248, 113, 113, 0.20);
+  --error-text: #fca5a5;
+  --info-bg: rgba(96, 165, 250, 0.08);
+  --info-border: rgba(96, 165, 250, 0.20);
+  --info-text: #93c5fd;
+
+  /* Shadows — Deep with Cyan Glow */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 16px 32px -8px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 20px rgba(6, 182, 212, 0.08);
+  --shadow-glow-md: 0 0 30px rgba(6, 182, 212, 0.12);
+  --shadow-glow-lg: 0 0 40px rgba(6, 182, 212, 0.18);
+
+  /* Glass Effect — Obsidian Glass */
+  --glass-bg: rgba(6, 12, 24, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+}
+
+/* Alias for :root default (always dark) */
+:root {
+  --bg-primary: #0a0f1a;
+  --bg-secondary: #0d1424;
+  --bg-tertiary: #111827;
+  --bg-elevated: #131c2e;
+  --bg-code: #070b14;
+  --bg-inline-code: rgba(6, 182, 212, 0.08);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-disabled: #374151;
+  --text-inverse: #0a0f1a;
+  --text-link: #06b6d4;
+  --text-link-hover: #22d3ee;
+
+  --border-primary: rgba(255, 255, 255, 0.06);
+  --border-secondary: rgba(255, 255, 255, 0.03);
+  --border-hover: rgba(6, 182, 212, 0.30);
+  --border-focus: #06b6d4;
+  --border-divider: rgba(255, 255, 255, 0.06);
+
+  --brand-primary: #06b6d4;
+  --brand-primary-hover: #0891b2;
+  --brand-primary-active: #0e7490;
+  --brand-secondary: #22d3ee;
+  --brand-success: #34d399;
+  --brand-warning: #fbbf24;
+  --brand-error: #f87171;
+  --brand-info: #60a5fa;
+
+  --success-bg: rgba(52, 211, 153, 0.08);
+  --success-border: rgba(52, 211, 153, 0.20);
+  --success-text: #6ee7b7;
+  --warning-bg: rgba(251, 191, 36, 0.08);
+  --warning-border: rgba(251, 191, 36, 0.20);
+  --warning-text: #fde68a;
+  --error-bg: rgba(248, 113, 113, 0.08);
+  --error-border: rgba(248, 113, 113, 0.20);
+  --error-text: #fca5a5;
+  --info-bg: rgba(96, 165, 250, 0.08);
+  --info-border: rgba(96, 165, 250, 0.20);
+  --info-text: #93c5fd;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 16px 32px -8px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 20px rgba(6, 182, 212, 0.08);
+  --shadow-glow-md: 0 0 30px rgba(6, 182, 212, 0.12);
+  --shadow-glow-lg: 0 0 40px rgba(6, 182, 212, 0.18);
+
+  --glass-bg: rgba(6, 12, 24, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+}
+
+/* Global resets & base styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code {
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Monaco, 'Cascadia Code', monospace;
+}
+
+/* Custom scrollbar — Deep Space Navy track */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 182, 212, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.30);
+}
+
+/* Selection — Cyan highlight */
+::selection {
+  background: rgba(6, 182, 212, 0.25);
+  color: var(--text-primary);
+}
+
+/* ============================================
+   SIGNATURE ANIMATIONS
+   ============================================ */
+
+/* Border-Trace: Rotating conic-gradient border */
+.border-trace {
+  position: relative;
+  overflow: hidden;
+}
+
+.border-trace::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: conic-gradient(
+    from var(--border-angle, 0deg),
+    transparent 0%,
+    transparent 70%,
+    #22d3ee 78%,
+    #06b6d4 85%,
+    transparent 92%,
+    transparent 100%
+  );
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: border-rotate 3s linear infinite;
+}
+
+.border-trace:hover::before {
+  opacity: 1;
+}
+
+.border-trace::after {
+  content: '';
+  position: absolute;
+  inset: 1px;
+  background: var(--bg-secondary);
+  border-radius: inherit;
+  z-index: -1;
+}
+
+@keyframes border-rotate {
+  to {
+    --border-angle: 360deg;
+  }
+}
+
+/* Fallback for browsers not supporting @property */
+@supports not (background: conic-gradient(from 0deg, red, blue)) {
+  .border-trace::before {
+    background: linear-gradient(45deg, transparent, #06b6d4, transparent);
+  }
+}
+
+/* Register custom property for animation */
+@property --border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+/* Diagonal Sweep: Light reflection on glass panels */
+.glass-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-sweep::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.03),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0s;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.glass-sweep:hover::before {
+  left: 150%;
+  transition: left 0.6s ease;
+}
+
+/* Carry-Pulse: Soft breathing for active states */
+@keyframes carry-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+.active-pulse {
+  animation: carry-pulse 2s ease-in-out infinite;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+}
+
+.glass-card {
+  background: rgba(6, 12, 24, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.08);
+}
+
+/* Glow on hover */
+.glow-hover {
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.08);
+}
