@@ -1,0 +1,195 @@
+/* ============================================
+   Yongha Brand Design System — Theme Variables
+   Premium Dark & Cyan Aesthetic
+   ============================================ */
+
+/* Dark Theme (Default) */
+:root[data-theme="dark"] {
+  /* Background Colors */
+  --bg-primary: #000000;
+  --bg-secondary: #0d1424;
+  --bg-tertiary: #0a0f1a;
+  --bg-elevated: #0d1424;
+  --bg-code: #0a0f1a;
+  --bg-inline-code: rgba(6, 182, 212, 0.08);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+  --bg-glass: rgba(6, 12, 24, 0.75);
+
+  /* Text Colors */
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-disabled: #374151;
+  --text-inverse: #000000;
+  --text-link: #22d3ee;
+  --text-link-hover: #67e8f9;
+
+  /* Border Colors */
+  --border-primary: rgba(255, 255, 255, 0.06);
+  --border-secondary: rgba(255, 255, 255, 0.04);
+  --border-hover: rgba(6, 182, 212, 0.20);
+  --border-focus: #06b6d4;
+  --border-divider: rgba(255, 255, 255, 0.06);
+
+  /* Brand Colors */
+  --brand-primary: #06b6d4;
+  --brand-primary-hover: #0891b2;
+  --brand-primary-active: #0e7490;
+  --brand-secondary: #22d3ee;
+  --brand-success: #a3e635;
+  --brand-warning: #fbbf24;
+  --brand-error: #f87171;
+  --brand-info: #06b6d4;
+
+  /* Accent Colors */
+  --accent-blue: rgba(6, 182, 212, 0.10);
+  --accent-purple: rgba(139, 92, 246, 0.10);
+  --accent-green: rgba(163, 230, 53, 0.10);
+  --accent-red: rgba(248, 113, 113, 0.10);
+  --accent-yellow: rgba(251, 191, 36, 0.10);
+  --accent-cyan: rgba(6, 182, 212, 0.10);
+
+  /* Semantic Colors */
+  --success-bg: rgba(163, 230, 53, 0.10);
+  --success-border: rgba(163, 230, 53, 0.30);
+  --success-text: #a3e635;
+  --warning-bg: rgba(251, 191, 36, 0.10);
+  --warning-border: rgba(251, 191, 36, 0.30);
+  --warning-text: #fbbf24;
+  --error-bg: rgba(248, 113, 113, 0.10);
+  --error-border: rgba(248, 113, 113, 0.30);
+  --error-text: #f87171;
+  --info-bg: rgba(6, 182, 212, 0.10);
+  --info-border: rgba(6, 182, 212, 0.30);
+  --info-text: #22d3ee;
+
+  /* Syntax Highlighting Colors */
+  --syntax-keyword: #f472b6;
+  --syntax-string: #a3e635;
+  --syntax-function: #22d3ee;
+  --syntax-number: #c084fc;
+  --syntax-comment: #4b5563;
+  --syntax-variable: #e5e7eb;
+  --syntax-operator: #f472b6;
+  --syntax-tag: #f472b6;
+  --syntax-attribute: #a3e635;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.8);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.8), 0 1px 2px -1px rgba(0, 0, 0, 0.8);
+  --shadow-base: 0 2px 4px 0 rgba(0, 0, 0, 0.9);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.9), 0 2px 4px -2px rgba(0, 0, 0, 0.9);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.9), 0 4px 6px -4px rgba(0, 0, 0, 0.9);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.95), 0 8px 10px -6px rgba(0, 0, 0, 0.95);
+  --shadow-glow: 0 0 20px rgba(6, 182, 212, 0.08);
+  --shadow-glow-strong: 0 0 30px rgba(6, 182, 212, 0.15);
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+  /* Background Colors */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+  --bg-elevated: #ffffff;
+  --bg-code: #f1f5f9;
+  --bg-inline-code: rgba(6, 182, 212, 0.06);
+  --bg-hover: rgba(6, 182, 212, 0.05);
+  --bg-active: rgba(6, 182, 212, 0.10);
+  --bg-glass: rgba(241, 245, 249, 0.80);
+
+  /* Text Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #94a3b8;
+  --text-disabled: #cbd5e1;
+  --text-inverse: #f8fafc;
+  --text-link: #0891b2;
+  --text-link-hover: #0e7490;
+
+  /* Border Colors */
+  --border-primary: rgba(15, 23, 42, 0.08);
+  --border-secondary: rgba(15, 23, 42, 0.05);
+  --border-hover: rgba(6, 182, 212, 0.25);
+  --border-focus: #0891b2;
+  --border-divider: rgba(15, 23, 42, 0.08);
+
+  /* Brand Colors */
+  --brand-primary: #0891b2;
+  --brand-primary-hover: #0e7490;
+  --brand-primary-active: #155e75;
+  --brand-secondary: #06b6d4;
+  --brand-success: #65a30d;
+  --brand-warning: #d97706;
+  --brand-error: #dc2626;
+  --brand-info: #0891b2;
+
+  /* Accent Colors */
+  --accent-blue: rgba(8, 145, 178, 0.08);
+  --accent-purple: rgba(139, 92, 246, 0.08);
+  --accent-green: rgba(101, 163, 13, 0.08);
+  --accent-red: rgba(220, 38, 38, 0.08);
+  --accent-yellow: rgba(217, 119, 6, 0.08);
+  --accent-cyan: rgba(8, 145, 178, 0.08);
+
+  /* Semantic Colors */
+  --success-bg: rgba(101, 163, 13, 0.08);
+  --success-border: rgba(101, 163, 13, 0.25);
+  --success-text: #4d7c0f;
+  --warning-bg: rgba(217, 119, 6, 0.08);
+  --warning-border: rgba(217, 119, 6, 0.25);
+  --warning-text: #b45309;
+  --error-bg: rgba(220, 38, 38, 0.08);
+  --error-border: rgba(220, 38, 38, 0.25);
+  --error-text: #b91c1c;
+  --info-bg: rgba(8, 145, 178, 0.08);
+  --info-border: rgba(8, 145, 178, 0.25);
+  --info-text: #0e7490;
+
+  /* Syntax Highlighting Colors */
+  --syntax-keyword: #be185d;
+  --syntax-string: #4d7c0f;
+  --syntax-function: #0e7490;
+  --syntax-number: #7c3aed;
+  --syntax-comment: #94a3b8;
+  --syntax-variable: #0f172a;
+  --syntax-operator: #be185d;
+  --syntax-tag: #be185d;
+  --syntax-attribute: #4d7c0f;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+  --shadow-base: 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.10), 0 8px 10px -6px rgba(0, 0, 0, 0.10);
+  --shadow-glow: 0 0 20px rgba(8, 145, 178, 0.06);
+  --shadow-glow-strong: 0 0 30px rgba(8, 145, 178, 0.12);
+}
+
+/* Theme transition */
+body {
+  transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1),
+              color 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code {
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Monaco, 'Cascadia Code', Consolas, monospace;
+}
